@@ -1,1 +1,1 @@
-new version
+version of main class
